@@ -1,0 +1,44 @@
+{
+  "@@locale": "en",
+  "settingsTitle": "Settings",
+  "accountSection": "Account",
+  "editProfile": "Edit Profile",
+  "changePassword": "Change Password",
+  "privacySettings": "Privacy Settings",
+  "preferencesSection": "Preferences",
+  "unitsTitle": "Units",
+  "languageTitle": "Language",
+  "notificationsSection": "Notifications",
+  "pushNotifications": "Push Notifications",
+  "emailAlerts": "Email Alerts",
+  "supportSection": "Support",
+  "helpCenter": "Help Center",
+  "termsOfService": "Terms of Service",
+  "logout": "Logout",
+  "deleteAccount": "Delete Account",
+  "deleteAccountTitle": "Delete Account?",
+  "deleteAccountWarning": "This action is permanent and will delete all your fitness data, history, and active plans.",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "connectedDevicesTitle": "Connected Devices",
+  "connectedDevicesSubtitle": "Sync your workouts, steps, and biometrics automatically by connecting your favorite health platforms.",
+  "availableIntegrations": "AVAILABLE INTEGRATIONS",
+  "appleHealthOnlyOnIos": "Apple Health is only available on iOS devices.",
+  "successfullyConnected": "Successfully connected to {deviceName}",
+  "@successfullyConnected": {
+    "placeholders": {
+      "deviceName": {
+        "type": "String"
+      }
+    }
+  },
+  "permissionDenied": "Permission denied for {deviceName}",
+  "@permissionDenied": {
+    "placeholders": {
+      "deviceName": {
+        "type": "String"
+      }
+    }
+  },
+  "errorConnecting": "Error connecting to health platform"
+}

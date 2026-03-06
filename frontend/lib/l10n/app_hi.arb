@@ -1,0 +1,44 @@
+{
+  "@@locale": "hi",
+  "settingsTitle": "सेटिंग्स",
+  "accountSection": "खाता",
+  "editProfile": "प्रोफ़ाइल संपादित करें",
+  "changePassword": "पासवर्ड बदलें",
+  "privacySettings": "गोपनीयता सेटिंग्स",
+  "preferencesSection": "प्राथमिकताएं",
+  "unitsTitle": "इकाइयां",
+  "languageTitle": "भाषा",
+  "notificationsSection": "सूचनाएं",
+  "pushNotifications": "पुश सूचनाएं",
+  "emailAlerts": "ईमेल अलर्ट",
+  "supportSection": "समर्थन",
+  "helpCenter": "मदद केंद्र",
+  "termsOfService": "सेवा की शर्तें",
+  "logout": "लॉग आउट",
+  "deleteAccount": "खाता हटाएं",
+  "deleteAccountTitle": "खाता हटाएं?",
+  "deleteAccountWarning": "यह कार्रवाई स्थायी है और आपका सभी फिटनेस डेटा, इतिहास और सक्रिय योजनाएं हटा देगी।",
+  "cancel": "रद्द करें",
+  "delete": "हटाएं",
+  "connectedDevicesTitle": "जुड़े हुए उपकरण",
+  "connectedDevicesSubtitle": "अपने पसंदीदा स्वास्थ्य प्लेटफार्मों को जोड़कर अपने वर्कआउट, कदम और बायोमेट्रिक्स को स्वचालित रूप से सिंक करें।",
+  "availableIntegrations": "उपलब्ध एकीकरण",
+  "appleHealthOnlyOnIos": "Apple Health केवल iOS उपकरणों पर उपलब्ध है।",
+  "successfullyConnected": "{deviceName} से सफलतापूर्वक जुड़ गया",
+  "@successfullyConnected": {
+    "placeholders": {
+      "deviceName": {
+        "type": "String"
+      }
+    }
+  },
+  "permissionDenied": "{deviceName} के लिए अनुमति अस्वीकार कर दी गई",
+  "@permissionDenied": {
+    "placeholders": {
+      "deviceName": {
+        "type": "String"
+      }
+    }
+  },
+  "errorConnecting": "स्वास्थ्य प्लेटफ़ॉर्म से जुड़ने में त्रुटि"
+}

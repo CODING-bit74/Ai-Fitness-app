@@ -1,0 +1,196 @@
+--- STT Request ---
+Size: 106700, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_c6a192dc-a735-4361-b0d1-4f000ee90a56","transcript":"How can I increase my weight?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.994}
+--- STT Request ---
+Size: 102874, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_c3b69186-17dd-499f-b4c9-59cb1ef6e838","transcript":"And what needs to be done to lose weight?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.994}
+--- STT Request ---
+Size: 104180, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_05b01faf-41eb-42c6-bd5b-b9a48dc57a01","transcript":"Tell me my weight loss diet plan.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.972}
+--- STT Request ---
+Size: 159117, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_576ab70f-17ec-46d7-9bdd-ee425da0c6b9","transcript":"My weight is seventy, my height is one ninety, so how can I gain my weight?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.982}
+--- STT Request ---
+Size: 95401, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_815b47b2-baed-4a5f-8127-fd8f408f3cd1","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.999}
+--- STT Request ---
+Size: 88883, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_63d143ca-37ed-4e3e-8c2f-ff28bdb9c640","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.999}
+--- STT Request ---
+Size: 89995, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_dd57421e-10c0-4712-9058-e315836eea89","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":1.0}
+--- STT Request ---
+Size: 211103, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_1a566ca7-9441-4276-b868-b6b71a698879","transcript":"What is your full name?","language_code":"en-IN","diarized_transcript":null,"language_probability":0.993}
+--- STT Request ---
+Size: 104075, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_faddf184-d08a-487d-a86d-545274531e5d","transcript":"How old am I?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.993}
+--- STT Request ---
+Size: 124409, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_c2f97536-0bda-4ce3-923d-aca7588fc3db","transcript":"I want to lose weight, so I need a full diet plan.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.979}
+--- STT Request ---
+Size: 87125, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_44db24ea-aae6-432d-9e10-1bc5b4261418","transcript":"Save this plan.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.984}
+--- STT Request ---
+Size: 93611, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_0ecf7e77-7d7d-4f97-a855-3ae7d43eb7ed","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.999}
+--- STT Request ---
+Size: 93037, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_69abc3c8-d4fd-4b1d-82c9-dddd5b6040af","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.999}
+--- STT Request ---
+Size: 90223, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_ec881150-253b-49a5-a8fd-c9434d588847","transcript":"What is my name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.995}
+--- STT Request ---
+Size: 92644, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_ae0b8f8f-cdb4-4c9f-aed9-60ecd77bca2a","transcript":"What is my fitness goal?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.988}
+--- STT Request ---
+Size: 91574, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_ebf7e5e0-b417-4f6b-bcae-8616b387ee16","transcript":"How can I stay fit?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.994}
+--- STT Request ---
+Size: 83582, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_e757c179-24a6-4c83-b5c6-03fcb3aeb869","transcript":"What's my height?","language_code":"en-IN","diarized_transcript":null,"language_probability":0.977}
+--- STT Request ---
+Size: 57380, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_a4828aa7-3aae-4c60-a74f-9560bfb4180f","transcript":"","language_code":"pa-IN","diarized_transcript":null,"language_probability":0.262}
+--- STT Request ---
+Size: 57704, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_12af8986-a370-48b3-8f52-116bbb61c97e","transcript":"","language_code":"gu-IN","diarized_transcript":null,"language_probability":0.486}
+--- STT Request ---
+Size: 99452, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_ae5a3900-3a71-45d3-b472-2f19864a24cd","transcript":"I didn't quite catch that. Could you please repeat?","language_code":"en-IN","diarized_transcript":null,"language_probability":0.987}
+--- STT Request ---
+Size: 58590, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_0eda1358-dc2d-495f-bac7-1618c3c768dc","transcript":"","language_code":"pa-IN","diarized_transcript":null,"language_probability":0.325}
+--- STT Request ---
+Size: 98774, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_44e0a09e-32fc-4b0f-bd74-3de7701828b8","transcript":"What is my name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.999}
+--- STT Request ---
+Size: 89457, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_d997c7f1-3b9c-4436-8466-44cdc7f0190e","transcript":"What is my fitness goal?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.974}
+--- STT Request ---
+Size: 78660, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_7d4e784a-aec4-4804-8ba5-d9a30d9fbcfe","transcript":"I asked him.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.993}
+--- STT Request ---
+Size: 116396, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_9763ed19-c2b2-40bf-bc67-022646b224ac","transcript":"What is my workout plan right now?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.976}
+--- STT Request ---
+Size: 130398, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_0c3337e0-c457-4960-a8c9-50fd1270c38d","transcript":"I want to update my workout plan.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.979}
+--- STT Request ---
+Size: 114365, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_96863670-b305-4058-bcc7-69f17abb1b54","transcript":"I need to take this to the intermediate level.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.988}
+--- STT Request ---
+Size: 80919, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_632034d4-7fa8-41c0-8d9f-4d12b5c05ac6","transcript":"Yes, please make it.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.989}
+--- STT Request ---
+Size: 111908, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260227_d192a33a-c2c8-4ef5-a438-bb2556aa1b51","transcript":"Tell me one by one what all you have added to this plan.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.995}
+--- STT Request ---
+Size: 86360, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260228_38172a11-266d-4569-bb41-1ceca571c43e","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":1.0}
+--- STT Request ---
+Size: 85618, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260228_bf50b7b5-1fc8-4e78-a5b4-519a96ccded4","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":1.0}
+--- STT Request ---
+Size: 90889, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260228_9f367972-46d5-4760-ad3f-41c5dc9dce36","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.999}
+--- STT Request ---
+Size: 84431, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260228_cd31e7e1-c693-4547-af10-82133a9106aa","transcript":"What is your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":1.0}
+--- STT Request ---
+Size: 112977, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260301_07122b84-15a8-4f63-bf39-74789b0947be","transcript":"Good morning, good morning coach.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.77}
+--- STT Request ---
+Size: 97550, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260301_b5fdd63e-3ee5-4bad-aced-0d7917511f08","transcript":"Currently, is it morning or night?","language_code":"en-IN","diarized_transcript":null,"language_probability":0.623}
+--- STT Request ---
+Size: 156514, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260301_8653fd07-3694-42d8-bacf-eb214847003b","transcript":"Coach, please tell me my current location.","language_code":"en-IN","diarized_transcript":null,"language_probability":0.521}
+--- STT Request ---
+Size: 100175, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260302_e156ee2f-c659-4dde-b166-edf798f48f05","transcript":"Hey coach, how are you?","language_code":"en-IN","diarized_transcript":null,"language_probability":0.635}
+--- STT Request ---
+Size: 150897, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260302_ee95ddac-f545-4ce4-a00f-4c8083bdfaf2","transcript":"Give me a summary report of the workout I did today and the calories I ate.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.99}
+--- STT Request ---
+Size: 146855, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260302_bbaeced6-4279-478d-9346-1cd484908fa1","transcript":"Give me a summary detail of the workout I did today and the calories I ate.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.992}
+--- STT Request ---
+Size: 178800, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260302_a4f23a33-246d-44fc-891b-dea161ff0671","transcript":"Can you give me a summary of the diet plan I just generated? How to eat and how to use it?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.997}
+--- STT Request ---
+Size: 115472, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260302_b5cf1b8d-f7ef-4644-bdec-1fd232d20aaa","transcript":"What should I eat in the morning and what should I eat in the afternoon?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.996}
+--- STT Request ---
+Size: 91796, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260303_24b27219-ffd6-4f79-8999-80f884f7ce67","transcript":"Hey coach, how are you?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.76}
+--- STT Request ---
+Size: 221119, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260303_855743e2-32d8-4727-971e-2f9b389d598b","transcript":"I have created a workout plan for my six apps. So, can you tell me a little about it? What to eat, what not to eat, and how to keep it active?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.987}
+--- STT Request ---
+Size: 149914, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260303_5db9e000-d96c-44de-8030-a7316568f5c0","transcript":"Coach, I am from a middle-class family, so please tell me the diet plan according to the middle-class family.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.982}
+--- STT Request ---
+Size: 90444, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260303_644260dc-2e29-42cc-a236-1f5f6d54bfc1","transcript":"Hey coach, what's your name?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.813}
+--- STT Request ---
+Size: 155944, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260303_afdb5751-d75a-4ab4-af3a-f6efa400443e","transcript":"Give me a summary of my fitness goals for today, and also a summary of the task I completed.","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.99}
+--- STT Request ---
+Size: 111206, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260303_305739a5-86b9-4877-9e53-61f4a8ff067f","transcript":"Hey Kosh Shanti WhatsApp","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.746}
+--- STT Request ---
+Size: 94140, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260304_d41be046-2bea-4482-b023-a69e29905bac","transcript":"Hi coach, how are you?","language_code":"hi-IN","diarized_transcript":null,"language_probability":0.521}
+--- STT Request ---
+Size: 81916, Type: application/octet-stream
+Status: 200
+Response: {"request_id":"20260304_b3cb8b5f-5ae9-4b0d-9a72-bf450e719449","transcript":"Hi coach, how are you?","language_code":"en-IN","diarized_transcript":null,"language_probability":0.552}
